@@ -152,15 +152,6 @@ R = (Ns / Na) × 100%
 - [ArcGIS StoryMaps](https://storymaps.arcgis.com/)
 - [GitHub Pages](https://pages.github.com/)
 
-## 十、專案資訊
-
-- 課程名稱：都市計畫與空間資訊
-- 研究主題：AI 商圈韌性環境調查
-- 研究案例：如果今晚，文華路休息了？
-- 系統名稱：交接查店
-- 系統類型：Web Application
-- 開發方式：生成式 AI 輔助程式設計
-- 開發年度：2026 年
 ---
 
 本專案作為都市計畫、地理資訊系統及生成式 AI 整合應用之課程研究成果，提供教學、研究及學術交流使用。
